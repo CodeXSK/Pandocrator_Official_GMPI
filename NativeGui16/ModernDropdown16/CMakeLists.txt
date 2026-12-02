@@ -1,0 +1,5 @@
+if(COMMAND gmpi_objc_class_suffix)
+ gmpi_objc_class_suffix(PandocratorModernDropdown16)
+endif()
+gmpi_plugin(PROJECT_NAME ModernDropdownNativeGui16 HAS_GUI FORMATS_LIST GMPI SOURCE_FILES ModernDropdownGui.cpp)
+target_include_directories(ModernDropdownNativeGui16 PRIVATE "${CMAKE_CURRENT_LIST_DIR}/..")

@@ -1,0 +1,5 @@
+if(COMMAND gmpi_objc_class_suffix)
+ gmpi_objc_class_suffix(PandocratorAdvancedPresetBrowser16)
+endif()
+gmpi_plugin(PROJECT_NAME AdvancedPresetBrowserNativeGui16 HAS_GUI FORMATS_LIST GMPI SOURCE_FILES AdvancedPresetBrowserGui.cpp)
+target_include_directories(AdvancedPresetBrowserNativeGui16 PRIVATE "${CMAKE_CURRENT_LIST_DIR}/..")
